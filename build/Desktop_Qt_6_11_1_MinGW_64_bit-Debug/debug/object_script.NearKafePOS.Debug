@@ -1,0 +1,11 @@
+debug/main.o
+debug/mainwindow.o
+debug/menu.o
+debug/menupromo.o
+debug/kafe.o
+debug/itempesanan.o
+debug/kasir.o
+debug/pesanan.o
+debug/pembayaran.o
+debug/laporanharian.o
+debug/moc_mainwindow.o

@@ -1,0 +1,11 @@
+release/main.o
+release/mainwindow.o
+release/menu.o
+release/menupromo.o
+release/kafe.o
+release/itempesanan.o
+release/kasir.o
+release/pesanan.o
+release/pembayaran.o
+release/laporanharian.o
+release/moc_mainwindow.o
